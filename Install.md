@@ -10,6 +10,6 @@
 
 #### yarn add --dev babel-polyfill
 
-#### yarn add eslint-plugin-jest
+#### yarn add --dev eslint-plugin-jest
 
-#### yarn add mock-local-storage
+#### yarn add --dev mock-local-storage
