@@ -6,7 +6,9 @@
 
 #### yarn add --dev ts-jest @types/jest @types/enzyme @types/enzyme-adapter-react-16
 
-#### yarn add --dev babel-plugin-transform-es2015-modules-commonjs babel-polyfill
+#### yarn add --dev babel-plugin-transform-es2015-modules-commonjs
+
+#### yarn add --dev babel-polyfill
 
 #### yarn add eslint-plugin-jest
 
