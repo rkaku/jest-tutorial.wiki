@@ -2,7 +2,7 @@
 
 #### yarn add --dev enzyme enzyme-adapter-react-16 enzyme-to-json
 
-#### yarn add --dev jest-enzyme check-prop-types
+#### yarn add --dev jest-enzyme check-prop-types moxios
 
 #### yarn add --dev ts-jest @types/jest @types/enzyme @types/enzyme-adapter-react-16
 
