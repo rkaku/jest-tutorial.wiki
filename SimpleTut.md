@@ -81,7 +81,7 @@ import checkPropTypes from 'check-prop-types';
  * @param {object} expectedProps - Expected props.
  * @returns {object}
  */
-export default function(component, expectedProps) {
+export default (component, expectedProps) => {
   const propError = checkPropTypes(
     component.propTypes,
     expectedProps,
