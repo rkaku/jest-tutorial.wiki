@@ -1,4 +1,4 @@
-# Absolute Imports
+# Absolute Imports jsconfig.json
 
 ```json
 {
