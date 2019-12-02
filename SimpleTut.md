@@ -110,7 +110,7 @@ import rootReducer from 'reducers';
  * @param {object} initialState - Initial state for this store.
  * @returns {Store} - Provider with Redux store.
  */
-export default ({ children, initialState }) => {
+export default ({ children, initialState = {} }) => {
   const store = createStore(
     rootReducer,
     initialState,
