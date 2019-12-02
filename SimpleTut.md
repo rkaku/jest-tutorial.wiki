@@ -64,7 +64,7 @@ beforeEach(() => {
  * @param {string} attr - Value of data-test attribute for search.
  * @returns {ShallowWrapper}
  */
-export default function findByTestAttr(component, attr) => {
+export default (component, attr) => {
   const wrapper = component.find(`[data-test="${attr}"]`);
   return wrapper;
 };
